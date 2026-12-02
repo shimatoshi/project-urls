@@ -65,6 +65,12 @@
       "description": "Open WebUI(招待制)",
       "updated": "2026-11-30T09:51:10Z",
       "host": "shimabook3"
+    },
+    "genapp-zukan": {
+      "url": "https://jump-chemical-lovers-patricia.trycloudflare.com",
+      "description": "genapp: genapp-zukan",
+      "updated": "2026-12-02T07:08:24Z",
+      "host": "shimabook3"
     }
   }
 }
